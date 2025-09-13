@@ -1,0 +1,74 @@
+/* ---- Style général ---- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ---- Wrapper ---- */
+.wrapper {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  width: 300px;
+}
+
+/* ---- Écran ---- */
+.screen {
+  background: #252539;
+  color: #fff;
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* ---- Boutons ---- */
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 12px;
+}
+
+.calc-button {
+  background: #3b3b58;
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  font-size: 1.4rem;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.calc-button:hover {
+  background: #50507a;
+}
+
+.calc-button:active {
+  background: #6c6ca0;
+}
+
+/* ---- Boutons spéciaux ---- */
+.calc-button.double {
+  grid-column: span 2;
+}
+
+.calc-button:last-child {
+  background: #ff6b6b;
+}
+
+.calc-button:last-child:hover {
+  background: #ff8787;
+}
